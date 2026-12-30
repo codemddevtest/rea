@@ -1,0 +1,43 @@
+{
+  "base_sha": "0a705a5bbe7c7315fe83d25488241ae5712c6b0f",
+  "change_source": "compare",
+  "changed_component_count": 2,
+  "changed_components": [
+    "[root]",
+    "src"
+  ],
+  "changed_file_count": 3,
+  "changed_function_count": 2,
+  "changed_functions": [
+    "src.application.DoctorScope.configuredDoctorScope",
+    "src.application.DoctorScope.doctorScopeArguments"
+  ],
+  "deploy_targets": [],
+  "head_sha": "756e2eb82ad1add7360868dde8a9fb28bfa112b5",
+  "impacted_test_count": 1,
+  "impacted_tests": [
+    "src/cli/doctorSummary.test.ts"
+  ],
+  "lists_truncated": false,
+  "reason": "Some changed source files have no confirmed impacted test.",
+  "requires_full_suite": true,
+  "schema_version": 1,
+  "test_selection": [
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "src/cli/doctorSummary.test.ts"
+      ],
+      "changed_files_truncated": false,
+      "language": "javascript",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "src/cli/doctorSummary.test.ts"
+    }
+  ],
+  "unresolved_file_count": 1,
+  "unresolved_files": [
+    "src/application/DoctorScope.ts"
+  ]
+}
